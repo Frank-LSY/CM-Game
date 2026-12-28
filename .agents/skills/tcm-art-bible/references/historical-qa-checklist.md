@@ -22,6 +22,11 @@ a concrete remediation step.
       Western two-pan balance scales (replace with Chinese handheld steelyard
       `戥子 / Dengzi`), modern glass vials, or non-Chinese architecture motifs
       (Japanese torii/shoji drift, Qing-dynasty queue hairstyles).
+- [ ] **Stone-First Grinding Tools (`忌铁器`)**: Default boat-shaped herb grinders
+      (`惠夷槽 / 药碾`) and mortars (`药臼`) to **100% non-metallic carved grey
+      bluestone/granite** with thick stone walls and a solid integral stone base
+      (never thin spindly metal legs or iron/bronze sheen), unless metal is
+      explicitly specified.
 - [ ] **Social Class Restraint**: Rural clinics and village herbalists must NOT
       feature imperial dragons, bright gold leaf trim, or aristocratic silk
       brocade.

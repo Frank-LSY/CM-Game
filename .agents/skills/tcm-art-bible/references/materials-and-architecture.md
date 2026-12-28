@@ -8,7 +8,8 @@ Use these exact bilingual descriptors to maximize realism and prompt fidelity.
 | :--- | :--- | :--- |
 | 老榆木药柜/家具 | `aged dark elm wood with natural matte patina, subtle wood grain, edge wear around handles` | Matte-to-satin (`0.55-0.85`), slight hand-worn sheen on edges only; dusty recessed corners; NO modern gloss varnish. |
 | 粗糙天然麻布 | `coarse unbleached linen / worn hemp fabric, visible woven threads, matte finish, subtle frayed hem, natural cloth creases` | Very high roughness (`0.85-0.98`), zero specular reflection, subtle mending patches & mountain dust near hem. |
-| 氧化老黄铜（药碾/拉环/铜锁） | `tarnished antique brass / oxidized bronze, dark verdigris in recesses, softly rubbed dull-gold edges` | `Metallic = 1.0`; dark oxidation in crevices, softly burnished contact edges, never chrome-like. |
+| 氧化老黄铜（拉环/铜锁/戥子秤盘） | `tarnished antique brass / oxidized bronze, dark verdigris in recesses, softly rubbed dull-gold edges` | `Metallic = 1.0`; dark oxidation in crevices, softly burnished contact edges, never chrome-like. |
+| 手工粗凿老青石/麻石（石质惠夷槽/石臼） | `heavy hand-chiseled weathered grey bluestone / granite, 100% non-metallic natural stone, thick carved walls, fine chisel marks and mineral pores, faint pale dried herbal dust in crevices, smoothly abraded lighter grey satin-matte grinding track inside groove` | `Metallic = 0.0` strictly; high roughness (`0.85-0.95`) on chiseled outer walls vs smoother abraded matte sheen inside grinding track; thick stone-appropriate solid pedestal base (NO thin metal legs). |
 | 粗陶煎药砂锅 | `unglazed dark earthenware clay decoction pot, porous rough texture, soot-blackened bottom from charcoal fire` | High roughness clay body with matte charcoal soot gradient at base. |
 | 湿润青石板与青苔 | `weathered bluestone flagstones, damp surface variation, moss and packed dirt in crevices` | Strong dry-vs-damp roughness contrast (`0.85` dry vs `0.25` damp patches). |
 | 徽派风化粉墙 | `aged whitewashed lime plaster wall, subtle damp water stains at base, faint peeling plaster revealing grey brick` | Ultra-matte grainy plaster; mandatory ground-contact grime & dampness near floor. |
@@ -32,13 +33,16 @@ Use these exact bilingual descriptors to maximize realism and prompt fidelity.
 
 - **Furniture**: `Baizigui` (百子药柜), worn timber counter, wooden medicine
   step-ladder, pulse-diagnosis desk.
-- **TCM Tools**: Boat-shaped bronze herb roller (`药碾 / Yaonian`), cast-iron
-  herb slicing knife (`药铡刀`), **traditional Chinese handheld steelyard scale
-  (`戥子 / Dengzi`)**, clay decoction pot (`砂锅`) on charcoal brazier (`炭炉`),
-  ceramic mortar & pestle (`捣药钵`), silk-wrapped pulse pillow (`脉枕`), woven
-  bamboo herb-drying trays (`晒药竹匾`), brushed ink prescriptions on yellowed
-  mulberry paper (`泛黄宣纸脉案`), acupuncture needle roll (`针灸布卷`), wooden
-  gourd sign hanging under eaves (`悬壶`).
+- **TCM Tools**: Thick-walled carved grey bluestone boat-shaped herb grinder
+  (`石质惠夷槽 / 石药碾`, default non-metallic stone trough & stone wheel with aged
+  hardwood axle honoring TCM `忌铁器` herb-processing rules; separate trough &
+  wheel for interactive rolling animation), carved stone mortar & pestle (`石臼`),
+  cast-iron herb slicing knife (`药铡刀`), **traditional Chinese handheld
+  steelyard scale (`戥子 / Dengzi`)**, clay decoction pot (`砂锅`) on charcoal
+  brazier (`炭炉`), ceramic mortar & pestle (`捣药钵`), silk-wrapped pulse pillow
+  (`脉枕`), woven bamboo herb-drying trays (`晒药竹匾`), brushed ink prescriptions
+  on yellowed mulberry paper (`泛黄宣纸脉案`), acupuncture needle roll
+  (`针灸布卷`), wooden gourd sign hanging under eaves (`悬壶`).
 - **Detachable Character Field Gear (Separate Socket Props)**: Woven bamboo
   herb basket (`采药背篓`), short iron herb digging hoe (`小药锄`), bamboo rain
   hat (`斗笠`), walking staff (`山行木杖`).

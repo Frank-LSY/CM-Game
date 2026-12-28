@@ -22,5 +22,5 @@ You are assisting on **CM-Game**, a photorealistic open-world Traditional Chines
    - Large detachable gear (herb baskets, straw hats, hoes, staffs) MUST NOT be fused onto character turnarounds; design them as separate props mounted via engine skeletal sockets.
 4. **Historical TCM Accuracy**:
    - Traditional cross-collar garments MUST be **right-lapel (`交领右衽`, `y`-shaped collar from viewer's perspective)**, never reversed left-lapel.
-   - Use authentic Ming-era apothecary tools (e.g., Chinese steelyard `戥子 / Dengzi`, boat-shaped bronze herb roller `药碾`, clay decoction pot `煎药砂锅`, silk pulse pillow `脉枕`) rather than anachronistic Western balance scales or modern labware.
+   - Use authentic Ming-era apothecary tools (e.g., Chinese steelyard `戥子 / Dengzi`, thick-walled carved bluestone boat-shaped herb grinder `石质惠夷槽 / 药碾` honoring TCM `忌铁器` rules unless metal is explicitly requested, clay decoction pot `煎药砂锅`, silk pulse pillow `脉枕`) rather than anachronistic Western balance scales or modern labware.
 5. **Post-Generation Visual Audit**: Whenever images are generated for assets or scenes, explicitly inspect and report any flaws (pseudo-Chinese calligraphy requiring texture overlay, non-90° side-view drift, baked shadows, or historical anachronisms) before approving them for 3D conversion.
