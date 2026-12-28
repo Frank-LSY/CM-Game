@@ -8,9 +8,11 @@
 CM-Game/
 ├── AGENTS.md                                  # AI 协作总规则（自动约束画风与工作流）
 ├── docs/
-│   └── art-bible/
-│       ├── CM_Game_Art_Bible.md               # 美术圣经 v1.0（朝代、色板、PBR、人物、布光规范）
-│       └── references/                        # 已验证的高分视觉基准图（道具/角色/场景）
+│   ├── art-bible/
+│   │   ├── CM_Game_Art_Bible.md               # 美术圣经 v1.0（朝代、色板、PBR、人物、布光规范）
+│   │   └── references/                        # 已验证的高分视觉基准图（道具/角色/场景）
+│   └── guides/
+│       └── tcm_openworld_art_and_toolchain_guide.md  # 游戏美术系统学习路线与 AI/MCP/Skills 工具链蓝图
 └── .agents/
     └── skills/
         ├── tcm-art-bible/                     # 自定义 Skill：中医古风美术圣经与质检规范
