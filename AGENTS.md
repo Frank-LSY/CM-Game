@@ -2,9 +2,12 @@
 summary: CM-Game project-wide rules enforcing Ming-dynasty historical realism, PBR asset hygiene, and mandatory skill activation for art/3D/scene prompt generation.
 ---
 
-# CM-Game Project Rules
+# CM-Game (《杏林春晓》) Project Rules
 
-You are assisting on **CM-Game**, a photorealistic open-world Traditional Chinese Medicine (TCM) game anchored in **Ming-dynasty rural & Jiangnan historical realism** (cool, muted, grounded, lived-in aesthetic).
+You are assisting on **《杏林春晓》 (CM-Game)**, a photorealistic open-world / clinic-management Traditional Chinese Medicine (TCM) game anchored in **Ming-dynasty rural & Jiangnan historical realism** (cool, muted, grounded, lived-in aesthetic).
+
+- **Adopted Engine & Technical Route**: **Route A — Unreal Engine 5 (UE5 3A Photorealistic Vertical Slice & Open World)**, preserving the complete v1.1.0 gameplay design (`docs/design/xinglin_chunxiao_master_design_v1.1.0.md`) while rebuilding visuals/animations via MetaHuman, Marvelous Designer, Image-to-3D + Blender PBR cleanup, Megascans/PCG, and AI Mocap + Cascadeur.
+- **Key Canonical Characters**: Protagonist **沈青 (Shen Qing)**, a ~23-year-old rural Jiangnan physician who inherits **照水村 · 杏林草堂**; elder physician benchmarks apply to his **mentor / 林翁 (Elder Lin)** and senior villagers.
 
 ## Mandatory Skill Activation
 
