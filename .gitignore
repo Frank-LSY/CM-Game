@@ -1,0 +1,43 @@
+# OS & editor files
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.vscode/*
+!.vscode/settings.json
+!.vscode/extensions.json
+
+# Node / Web build artifacts (never commit huge single-file dist bundles)
+node_modules/
+dist/
+build/
+.vite/
+*.local
+.env
+.env.*
+
+# Oversized compiled single-file HTML deliverables (archive via Releases or Drive)
+*杏林春晓*.html
+
+# Blender backups
+*.blend1
+*.blend2
+
+# Unreal Engine generated / cache folders
+Binaries/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vs/
+*.sln
+*.opensdf
+*.sdf
+*.VC.db
+
+# Unity generated folders (note: do NOT ignore lowercase library/ used by TCM lore manuals)
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
