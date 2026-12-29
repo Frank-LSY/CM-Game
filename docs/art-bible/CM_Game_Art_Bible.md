@@ -69,5 +69,6 @@
 | :--- | :--- | :--- |
 | **大型道具正交三视图** | [ref_prop_baizigui_turnaround.jpg](./references/ref_prop_baizigui_turnaround.jpg) | 严格前/侧/后三视图、纯中灰底无阴影平光、侧面榫卯与背面框格清晰、老榆木哑光质感。*注：转 3D 前需裁掉底部文字标签，药签汉字后期叠真实字体。* |
 | **可动石器道具（装配 + 拆件分模）** | [ref_prop_huiyicao_stone_assembled.jpg](./references/ref_prop_huiyicao_stone_assembled.jpg) / [ref_prop_huiyicao_stone_parts.jpg](./references/ref_prop_huiyicao_stone_parts.jpg) | 100% 非金属粗凿老青石、厚壁实心石座、槽内浅灰磨痕包浆；**拆件图（空石槽 + 独立石轮木轴）无文字干扰，可直接切图生 3D 实现滚动碾药交互动画**。 |
-| **写实角色 A-Pose 三视图** | [ref_char_ming_herbalist_turnaround.jpg](./references/ref_char_ming_herbalist_turnaround.jpg) | 写实 60 岁东亚老医者、标准交领右衽（`y` 字领）、粗麻纹理与补丁真实、A-Pose 腋下干净、背面无背篓遮挡。*注：若中间侧视图偏 3/4 视角，转 3D 时仅取精准的前/后视图或单独重绘 90° 纯侧视。* |
+| **主角写实 A-Pose 三视图（沈青）** | [ref_char_shenqing_apose_turnaround.jpg](./references/ref_char_shenqing_apose_turnaround.jpg) | 23 岁明代江南年轻郎中、标准交领右衽（`y` 字领+右侧系结）、严格 90° 左侧正交无偏转、烟青灰粗麻分层、A-Pose 干净且药囊/葫芦三视图零穿帮，供 MetaHuman 捏脸与 Marvelous Designer 打版。 |
+| **长者写实 A-Pose 三视图（师父 / 林翁基准）** | [ref_char_ming_herbalist_turnaround.jpg](./references/ref_char_ming_herbalist_turnaround.jpg) | 写实 60 岁东亚老医者、标准交领右衽（`y` 字领）、粗麻纹理与补丁真实、A-Pose 腋下干净、背面无背篓遮挡。*注：若中间侧视图偏 3/4 视角，转 3D 时仅取精准的前/后视图或单独重绘 90° 纯侧视。* |
 | **引擎级场景布光参考** | [ref_scene_apothecary_dawn.jpg](./references/ref_scene_apothecary_dawn.jpg) | 窗外冷青晨光 vs 炭炉暖橙点光源对比、6 种 PBR 粗糙度拉开层次、墙皮剥落与青石板接触阴影自然。*注：正式资产需把右下西洋天平替换为中式戥子。* |

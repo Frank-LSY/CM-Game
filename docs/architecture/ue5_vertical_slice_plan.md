@@ -25,7 +25,7 @@
 ### 2.1 角色资产（先做 2 人）
 | 角色 | 剧情定位 | 推荐 3A 写实管线 | 基准设定状态 |
 | :--- | :--- | :--- | :--- |
-| **沈青（主角）** | 23 岁左右明代江南年轻郎中，接手师父草堂 | 三视图定妆 → **UE5 MetaHuman** 捏脸/骨骼 + **Marvelous Designer** 明代交领右衽分层旧麻布打版 + UE5 布料仿真 | 待导演定妆审核 |
+| **沈青（主角）** | 23 岁左右明代江南年轻郎中，接手师父草堂 | 三视图定妆 → **UE5 MetaHuman** 捏脸/骨骼 + **Marvelous Designer** 明代交领右衽分层旧麻布打版 + UE5 布料仿真 | ✅ 已定妆归档 [ref_char_shenqing_apose_turnaround.jpg](../art-bible/references/ref_char_shenqing_apose_turnaround.jpg) |
 | **师父 / 林翁**（兼长者 NPC 基准） | 60 岁清瘦山村老医者 | 同上（次要 NPC 可用前/后正交视图走 Tripo/Meshy + 绑骨） | ✅ 已归档 [ref_char_ming_herbalist_turnaround.jpg](../art-bible/references/ref_char_ming_herbalist_turnaround.jpg) |
 | **鹤生（首位来客）** | 照水村乡邻患者 | UE5 MetaHuman 乡民预设微调 + 朴素麻布平民衣 | 切片第 3 阶段补齐 |
 
